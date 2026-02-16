@@ -1,6 +1,6 @@
 {
   "name": "@atsuo-tech/w-skills-prisma",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scripts": {
     "clean": "rm -rf ./dist/prisma",
     "generate": "npm run clean && npx prisma generate && npx tsc",

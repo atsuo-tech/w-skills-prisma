@@ -27,6 +27,7 @@ model Skill {
 model Section {
   id        Int      @id @default(autoincrement())
   name      String
+  content   String
   skill     Skill    @relation(fields: [skillId], references: [id])
   skillId   Int
   createdAt DateTime @default(now())
