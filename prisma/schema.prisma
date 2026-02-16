@@ -17,6 +17,7 @@ model Skill {
   id             Int       @id @default(autoincrement())
   name           String
   description    String
+  published      Boolean   @default(false)
   tags           Tag[]
   sections       Section[]
   authorUniqueId String
